@@ -1,0 +1,2 @@
+Merhaba Gummy OS RAM disk!
+This file is read from fs.tar.

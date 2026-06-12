@@ -1,0 +1,20 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^New-Item -ItemType Directory -Force build \\| Out-Null; clang -target i686-elf -c src/syscall\\.c -o build/syscall\\.o -ffreestanding -O2 -Wall -Wextra -mno-sse -mno-sse2 -mno-avx -mno-mmx -march=i686; clang -target i686-elf -c src/idt\\.c -o build/idt\\.o -ffreestanding -O2 -Wall -Wextra -mno-sse -mno-sse2 -mno-avx -mno-mmx -march=i686; clang -target i686-elf -c src/kernel\\.c -o build/kernel\\.o -ffreestanding -O2 -Wall -Wextra -mno-sse -mno-sse2 -mno-avx -mno-mmx -march=i686; clang -target i686-elf -c modules/keyboard\\.c -o build/keyboard\\.o -ffreestanding -O2 -Wall -Wextra -mno-sse -mno-sse2 -mno-avx -mno-mmx -march=i686; ld\\.lld -T modules/link_module\\.ld -o build/keyboard\\.elf build/keyboard\\.o -nostdlib$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^clang -target i686-elf -c src/kernel\\.c -o build/kernel\\.o -ffreestanding -O2 -Wall -Wextra -mno-sse -mno-sse2 -mno-avx -mno-mmx -march=i686$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^cd \"c:\\\\Users\\\\Serdar\\\\Desktop\\\\gummy OS\" ; \\.\\\\build\\.bat 2>&1 \\| Select-Object -First 100$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^Push-Location 'c:\\\\Users\\\\Serdar\\\\Desktop\\\\gummy OS'; \\$cflags = @\\('-ffreestanding','-O2','-Wall','-Wextra','-mno-sse','-mno-sse2','-mno-avx','-mno-mmx','-march=i686'\\); \\$target = @\\('-target','i686-elf'\\); & clang @target -c 'src/task\\.c' -o 'build/task\\.verify\\.o' @cflags; if \\(\\$LASTEXITCODE -ne 0\\) \\{ exit \\$LASTEXITCODE \\}; & clang @target -c 'src/idt\\.c' -o 'build/idt\\.verify\\.o' @cflags; if \\(\\$LASTEXITCODE -ne 0\\) \\{ exit \\$LASTEXITCODE \\}; & clang @target -c 'src/syscall\\.c' -o 'build/syscall\\.verify\\.o' @cflags; if \\(\\$LASTEXITCODE -ne 0\\) \\{ exit \\$LASTEXITCODE \\}; & clang @target -c 'modules/shell\\.c' -o 'build/shell\\.verify\\.o' @cflags; exit \\$LASTEXITCODE$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
